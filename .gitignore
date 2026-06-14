@@ -1,0 +1,6 @@
+.myenv/
+.vscode/
+__pycache__/
+data/
+assets/
+gps-sdr-sim
